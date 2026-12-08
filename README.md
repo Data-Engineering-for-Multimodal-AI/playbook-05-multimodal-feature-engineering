@@ -486,5 +486,7 @@ This playbook was made using the Waymo Open Dataset, provided by Waymo LLC under
 
 ---
 
-[The book](https://oreil.ly/data-engineering-multimodal) · [All playbooks](https://github.com/Data-Engineering-for-Multimodal-AI#playbooks) · Previous: [Playbook 04 bonus](https://github.com/Data-Engineering-for-Multimodal-AI/playbook-04-bonus-multimodal-vector-similarity) · Next: [Playbook 06](https://github.com/Data-Engineering-for-Multimodal-AI/playbook-06-multimodal-graph-rag)
+Part of [The Playbooks](https://github.com/Data-Engineering-for-Multimodal-AI/playbooks), the companion code for the book. If this playbook helped you, star that repo so other readers can find it.
+
+[The book](https://oreil.ly/data-engineering-multimodal) · [All playbooks](https://github.com/Data-Engineering-for-Multimodal-AI/playbooks#playbooks) · Previous: [Playbook 04 bonus](https://github.com/Data-Engineering-for-Multimodal-AI/playbook-04-bonus-multimodal-vector-similarity) · Next: [Playbook 06](https://github.com/Data-Engineering-for-Multimodal-AI/playbook-06-multimodal-graph-rag)
 <!-- Substack post for this playbook: add link here -->
